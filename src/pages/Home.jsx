@@ -14,10 +14,7 @@ function Home() {
         {/* Video Background */}
         <div className="hero-video-container">
           <video className="hero-video" autoPlay loop muted playsInline>
-            <source
-              src="/hero-video.mp4"
-              type="video/mp4"
-            />
+            <source src="/hero-video.mp4" type="video/mp4" />
             {/* Fallback for unsupported video */}
             Your browser does not support the video tag.
           </video>
