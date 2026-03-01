@@ -1,0 +1,68 @@
+.particles-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: floatParticle linear infinite;
+}
+
+.particle:nth-child(3n) {
+  background: rgba(14, 116, 144, 0.7); /* Nigerian teal/cyan */
+}
+
+.particle:nth-child(3n + 1) {
+  background: rgba(249, 115, 22, 0.7); /* Nigerian orange */
+}
+
+.particle:nth-child(3n + 2) {
+  background: rgba(255, 255, 255, 0.8); /* White */
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translateY(100vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.7;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-100px) translateX(100px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Different animation for some particles */
+.particle:nth-child(even) {
+  animation-name: floatParticleReverse;
+}
+
+@keyframes floatParticleReverse {
+  0% {
+    transform: translateY(100vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.7;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-100px) translateX(-100px) rotate(-360deg);
+    opacity: 0;
+  }
+}
